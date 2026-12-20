@@ -152,10 +152,4 @@ The `tools/` directory holds the host-side scripts:
 - `clean_recording.py` — cleans and calibrates recordings
 - `train_models.py` — trains the posture and context networks
 - `export_models.py` — exports trained models to C header format (`tg_model.h`)
-
-## Limitations
-
-- The neural classification model was trained on a **single participant**.
-- Reported results come from **replay of recorded data**, not multi-participant live trials.
-- Calibration is held in RAM and lost at every power-off; the wearer must recalibrate after each power-on.
-- Movement detection cannot separate walking from standing (both are counted under moving time).
+  

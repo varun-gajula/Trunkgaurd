@@ -1,0 +1,79 @@
+# Dependencies
+node_modules/
+app/node_modules/
+
+# Expo / React Native build outputs
+.expo/
+app/.expo/
+dist/
+app/dist/
+web-build/
+app/web-build/
+expo-env.d.ts
+app/expo-env.d.ts
+.metro-health-check*
+*.tsbuildinfo
+
+# Generated native folders & Gradle / CMake build artifacts
+app/ios/
+app/android/
+app/.cxx/
+.gradle/
+.cxx/
+.kotlin/
+android/build/
+android/app/build/
+build/
+**/build/
+local.properties
+**/local.properties
+
+# Packaged binaries & signing secrets
+*.apk
+*.aab
+*.jks
+*.keystore
+*.p8
+*.p12
+*.key
+*.mobileprovision
+*.pem
+
+# Environment files & credentials
+.env
+.env.*
+*.env.local
+secrets.*
+
+# On-device LLM / ML model binaries (too large for git)
+*.gguf
+*.pte
+app/assets/models/*.gguf
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+*.egg-info/
+
+# Arduino build outputs
+*.hex
+*.bin
+*.elf
+*.map
+*.lst
+arduino_build/
+
+# Logs & OS/IDE metadata
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.claude/

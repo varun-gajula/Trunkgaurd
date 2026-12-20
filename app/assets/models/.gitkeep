@@ -1,0 +1,1 @@
+# Place quantized *.gguf Llama models here before building to bundle them uncompressed in APK assets/models/.

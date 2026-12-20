@@ -1,0 +1,35 @@
+{
+  "participant": "TEST",
+  "session": "1",
+  "height_cm": "",
+  "build": "",
+  "notes": "",
+  "port": "COM11",
+  "start": "2026-12-14T16:25:33",
+  "labels": {
+    "0": "rest",
+    "1": "held_still",
+    "2": "desk_work",
+    "3": "reach_bend",
+    "4": "walk_stand",
+    "5": "cal_upright",
+    "6": "cal_lean"
+  },
+  "postures": {
+    "q": "upright",
+    "w": "slouch",
+    "e": "straight_lean",
+    "r": "reclined",
+    "t": "left_lean",
+    "y": "right_lean",
+    "u": "none"
+  },
+  "stream_format": null,
+  "end": "2026-12-14T16:25:53",
+  "duration_s": 20.4,
+  "rows": 0,
+  "dropped_packets": 0,
+  "bad_lines": 0,
+  "rows_with_sensor_error": 0,
+  "avg_rate_hz": 0.0
+}
